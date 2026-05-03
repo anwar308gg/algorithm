@@ -1,0 +1,8 @@
+﻿/* ============================================================
+ * PROBLEM 4.3 — Count Digits (recursive)
+ * ============================================================ */
+int count_digits(int n) {
+    if (n < 0) n = -n;          /* handle negative just in case */
+    if (n < 10) return 1;       /* base case: single digit      */
+    return 1 + count_digits(n / 10);
+}

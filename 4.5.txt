@@ -1,0 +1,8 @@
+﻿/* ============================================================
+ * PROBLEM 4.5 — Palindrome Check (recursive)
+ * ============================================================ */
+int is_palindrome(char *str, int left, int right) {
+    if (left >= right) return 1;           /* base case */
+    if (str[left] != str[right]) return 0;
+    return is_palindrome(str, left + 1, right - 1);
+}
